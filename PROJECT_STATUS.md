@@ -1,5 +1,13 @@
 # Still project status
 
+## Android startup crash — 12 December 2026
+
+- Reproduced on the connected ZTE Blade A76 5G running Android 15, installed package `com.still.family`, version 1.0.8, code 9.
+- A normal launch aborted during React Native startup. The device crash log reports `[runtime not ready]: Error: react-native-reanimated is not installed!` and `OptionalDependencyNotInstalledError`.
+- This shows the required component was unavailable at runtime; it does not establish exactly whether dependency resolution, bundling, or native integration caused the failure.
+- Recovery task: locate original source and matching signing material, inspect dependency versions and native configuration, fix the integration, build a new APK and AAB, and verify a clean startup on the phone before considering Play testing. Preserve app data and signing identity.
+- The current web drawing prototype is not feature-equivalent to the Android app. No fixed APK, Play build, or matching full web app is available yet.
+
 Checked: 8 November 2026 (Australia/Perth).
 
 ## Google Play testing readiness
