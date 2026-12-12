@@ -8,6 +8,12 @@
 - Recovery task: locate original source and matching signing material, inspect dependency versions and native configuration, fix the integration, build a new APK and AAB, and verify a clean startup on the phone before considering Play testing. Preserve app data and signing identity.
 - The current web drawing prototype is not feature-equivalent to the Android app. No fixed APK, Play build, or matching full web app is available yet.
 
+### Further Git and Dev search
+
+- Listed the accessible `cjbbunno` GitHub repositories and live branches/tags of `still-apk-downloads`. The latter contains only `main` and the recovery branch; main points to the initial README commit and the APK release tag.
+- Searched Dev project files for `com.still.family` and the dependency name, plus locally available Git histories for changes containing the package name and commit subjects mentioning Still. No original Still source was identified. Git history searches cover locally available refs and selected source extensions, not every possible remote branch or inaccessible repository.
+- GitHub code search for `com.still.family` returned no result; its index coverage is not proof of absence. Dev/Downloads archive filename search found no identified Still source archive.
+
 Checked: 8 November 2026 (Australia/Perth).
 
 ## Google Play testing readiness
