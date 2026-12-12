@@ -1,5 +1,12 @@
 # Still project status
 
+## Separate drawing test rebuild
+
+- At the owner's request, created a separate Android drawing prototype from the existing web-review code, package `com.still.drawing.rebuild`, version 0.1.0. This does not reproduce the original Still family app or access its data.
+- Built with Android SDK tools and verified its test signature. The test signing key is stored locally outside Git and is unrelated to the original app's key.
+- Saved APK: `C:/Dev/Projects/App-Downloads/Current/Still-Drawing-Test/Still-Drawing-Test-0.1.0.apk`. SHA-256: `40279db5e9225e7758877858d008305127222689b6a9ccbc3c6b97e5b15b8005`.
+- The phone was disconnected during the build. Installation, startup, drawing, photo selection and saving on an actual device remain unverified. No Play upload or matching full-app rebuild is claimed.
+
 ## Android startup crash — 12 December 2026
 
 - Reproduced on the connected ZTE Blade A76 5G running Android 15, installed package `com.still.family`, version 1.0.8, code 9.
