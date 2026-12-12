@@ -7,6 +7,7 @@
 - This shows the required component was unavailable at runtime; it does not establish exactly whether dependency resolution, bundling, or native integration caused the failure.
 - Recovery task: locate original source and matching signing material, inspect dependency versions and native configuration, fix the integration, build a new APK and AAB, and verify a clean startup on the phone before considering Play testing. Preserve app data and signing identity.
 - The current web drawing prototype is not feature-equivalent to the Android app. No fixed APK, Play build, or matching full web app is available yet.
+- Repair investigation: the original APK's signer certificate SHA-256 is `1fcac835f2ada431c78d58ed05bdb1e4bb293984a7f562ae870c8e3d76436f6b`. No APK entry with `reanimated` or `worklets` in its name was found. This filename inspection does not prove all associated code is absent. The compiled bundle is not a recovered buildable project, and no matching signing key has been established. Re-signing an altered APK with another key would not be a verified in-place update.
 
 ### Further Git and Dev search
 
